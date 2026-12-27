@@ -16,6 +16,7 @@ I build web and mobile applications, developer tools, and backend systems. I enj
 
 ### 🔭 Currently building
 
+- **[Kalimbook](https://github.com/ArnabXD/kalimbook)** — Kalimba songs as auto-scrolling number tabs, with a tuner, for Android and iPhone. [Website](https://kalimbook.arnabxd.me)
 - **[emulaunch](https://github.com/ArnabXD/emulaunch)** — A TUI to discover and launch Android emulators and iOS simulators.
 - **pg-pilot** — Exploring lightweight PostgreSQL management tooling.
 - **[whatspurr](https://github.com/ArnabXD/whatspurr)** — A developer-friendly WhatsApp library built around whatsmeow.
@@ -52,7 +53,6 @@ Linux · AWS · Cloudflare · Git · GitHub Actions · CI/CD · Docker
 ### ⚡ Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-
 <!--END_SECTION:activity-->
 
 ### 🌐 Find me elsewhere
