@@ -53,6 +53,16 @@ Linux · AWS · Cloudflare · Git · GitHub Actions · CI/CD · Docker
 ### ⚡ Recent GitHub Activity
 
 <!--START_SECTION:activity-->
+1. 🎉 Merged PR [#23](https://github.com/ArnabXD/arnabxd.me/pull/23) in [ArnabXD/arnabxd.me](https://github.com/ArnabXD/arnabxd.me)
+2. 💪 Opened PR [#23](https://github.com/ArnabXD/arnabxd.me/pull/23) in [ArnabXD/arnabxd.me](https://github.com/ArnabXD/arnabxd.me)
+3. 🎉 Merged PR [#6](https://github.com/ArnabXD/kalimbook/pull/6) in [ArnabXD/kalimbook](https://github.com/ArnabXD/kalimbook)
+4. 💪 Opened PR [#6](https://github.com/ArnabXD/kalimbook/pull/6) in [ArnabXD/kalimbook](https://github.com/ArnabXD/kalimbook)
+5. 🎉 Merged PR [#5](https://github.com/ArnabXD/kalimbook/pull/5) in [ArnabXD/kalimbook](https://github.com/ArnabXD/kalimbook)
+6. 💪 Opened PR [#5](https://github.com/ArnabXD/kalimbook/pull/5) in [ArnabXD/kalimbook](https://github.com/ArnabXD/kalimbook)
+7. 🎉 Merged PR [#4](https://github.com/ArnabXD/kalimbook/pull/4) in [ArnabXD/kalimbook](https://github.com/ArnabXD/kalimbook)
+8. 🎉 Merged PR [#3](https://github.com/ArnabXD/kalimbook/pull/3) in [ArnabXD/kalimbook](https://github.com/ArnabXD/kalimbook)
+9. 💪 Opened PR [#4](https://github.com/ArnabXD/kalimbook/pull/4) in [ArnabXD/kalimbook](https://github.com/ArnabXD/kalimbook)
+10. 💪 Opened PR [#3](https://github.com/ArnabXD/kalimbook/pull/3) in [ArnabXD/kalimbook](https://github.com/ArnabXD/kalimbook)
 <!--END_SECTION:activity-->
 
 ### 🌐 Find me elsewhere
