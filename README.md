@@ -1,56 +1,22 @@
 # Hey, I'm Arnab 👋
 
-**Software Engineer · Full-stack TypeScript · React Native**
+I'm a software engineer from Kolkata. Most days I write TypeScript and build React Native and web apps, and I still get a little too excited when an animation feels just right.
 
-I build web and mobile applications, developer tools, and backend systems. I enjoy working across the stack — from crafting user experiences to designing APIs, optimizing performance, and shipping things to production.
+A lot of what I make starts with something annoying me. Juggling Postgres versions on Linux got old, so I built [pg-pilot](https://github.com/ArnabXD/pg-pilot). I wanted a quicker way to launch emulators, so there's [emulaunch](https://github.com/ArnabXD/emulaunch).
 
-### 👨‍💻 A little about me
+Before that there were Telegram bots, lots of them. Some are still around, like [TGVCBot](https://github.com/ArnabXD/TGVCBot) and [AnimeDB](https://github.com/ArnabXD/AnimeDB-tgbot), and open source is where I learned much of what I know, including as part of the [Ultroid](https://github.com/TeamUltroid/Ultroid) core team.
 
-- 📱 Building mobile and web experiences with **React Native, Expo, React & Next.js**
-- ⚙️ Working across the backend with **Node.js, Bun, and TypeScript**
-- 🧑‍💻 Experienced in technical leadership, sprint planning, and client-facing engineering
-- 🗄️ Working with **PostgreSQL, MongoDB, Redis & Firebase**
-- 🤖 Exploring AI engineering, LLM integrations, and agentic development workflows
-- 🦀 Experimenting with **Rust and Go**, particularly for developer tools
-- 🚀 Interested in self-hosting, infrastructure, and open-source software
+### What I'm up to
 
-### 🔭 Currently building
+- 🎵 **[Kalimbook](https://github.com/ArnabXD/kalimbook)**: kalimba songs as big numbers that scroll by themselves, so your thumbs can stay on the tines. [Try it](https://kalimbook.arnabxd.me)
+- 💬 **[whatspurr](https://github.com/ArnabXD/whatspurr)**: a friendlier way to build WhatsApp bots
+- 🦀 Poking at Rust and Go, mostly by building developer tools
 
-- **[Kalimbook](https://github.com/ArnabXD/kalimbook)** — Kalimba songs as auto-scrolling number tabs, with a tuner, for Android and iPhone. [Website](https://kalimbook.arnabxd.me)
-- **[emulaunch](https://github.com/ArnabXD/emulaunch)** — A TUI to discover and launch Android emulators and iOS simulators.
-- **pg-pilot** — Exploring lightweight PostgreSQL management tooling.
-- **[whatspurr](https://github.com/ArnabXD/whatspurr)** — A developer-friendly WhatsApp library built around whatsmeow.
+### What I usually reach for
 
-### 🛠️ Tech Stack
+TypeScript, React Native, Expo, Next.js, Node.js, Bun and Postgres. Cloudflare, Docker and Linux when it's time to ship.
 
-**Languages**
-
-TypeScript · JavaScript · Go · Rust · SQL
-
-**Frontend & Mobile**
-
-React · React Native · Expo · Next.js · Redux · Tailwind CSS
-
-**Backend & Databases**
-
-Node.js · Bun · Express · Fastify · PostgreSQL · MongoDB · Redis · Firebase
-
-**Infrastructure & Tools**
-
-Linux · AWS · Cloudflare · Git · GitHub Actions · CI/CD · Docker
-
-### 📦 Some things I've built
-
-| Project | Description | Language |
-|---|---|---|
-| [AProxy](https://github.com/ArnabXD/aproxy) | Anonymous proxy server with proxy discovery and rotation | Go |
-| [TGVCBot](https://github.com/ArnabXD/TGVCBot) | Telegram voice chat music streaming bot | TypeScript |
-| [emulaunch](https://github.com/ArnabXD/emulaunch) | Android emulator and iOS simulator launcher | Rust |
-| [whatspurr](https://github.com/ArnabXD/whatspurr) | WhatsApp automation and developer tooling | TypeScript |
-| [xor](https://github.com/xorgram/xor) | Telegram userbot ecosystem | TypeScript |
-| [AnimeDB-tgbot](https://github.com/ArnabXD/AnimeDB-tgbot) | Anime and manga search through Telegram | TypeScript |
-
-### ⚡ Recent GitHub Activity
+### Recent activity
 
 <!--START_SECTION:activity-->
 1. 🎉 Merged PR [#23](https://github.com/ArnabXD/arnabxd.me/pull/23) in [ArnabXD/arnabxd.me](https://github.com/ArnabXD/arnabxd.me)
@@ -65,12 +31,8 @@ Linux · AWS · Cloudflare · Git · GitHub Actions · CI/CD · Docker
 10. 💪 Opened PR [#3](https://github.com/ArnabXD/kalimbook/pull/3) in [ArnabXD/kalimbook](https://github.com/ArnabXD/kalimbook)
 <!--END_SECTION:activity-->
 
-### 🌐 Find me elsewhere
+### Say hi
 
-- **Portfolio:** [arnabxd.me](https://arnabxd.me)
-- **GitHub:** [@ArnabXD](https://github.com/ArnabXD)
-- **Twitter/X:** [@arnabparyali](https://twitter.com/arnabparyali)
+I'm open to full-time and freelance work. If you're building something, or just want to talk React Native performance, write to me at [arnabxd@proton.me](mailto:arnabxd@proton.me).
 
----
-
-*Building things, breaking things, and occasionally making them better.*
+[Website](https://arnabxd.me) · [Resume](https://arnabxd.me/resume.pdf) · [LinkedIn](https://linkedin.com/in/arnabparyali) · [X](https://twitter.com/arnabparyali)
