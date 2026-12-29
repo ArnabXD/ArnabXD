@@ -21,16 +21,16 @@ Before that there were Telegram bots, lots of them. Some are still around, like 
 ### ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#12](https://github.com/ArnabXD/kalimbook/pull/12) in [ArnabXD/kalimbook](https://github.com/ArnabXD/kalimbook)
-2. 🗣 Commented on [#12](https://github.com/ArnabXD/kalimbook/pull/12#issuecomment-8190759651) in [ArnabXD/kalimbook](https://github.com/ArnabXD/kalimbook)
-3. 💪 Opened PR [#12](https://github.com/ArnabXD/kalimbook/pull/12) in [ArnabXD/kalimbook](https://github.com/ArnabXD/kalimbook)
-4. 🎉 Merged PR [#11](https://github.com/ArnabXD/kalimbook/pull/11) in [ArnabXD/kalimbook](https://github.com/ArnabXD/kalimbook)
-5. 💪 Opened PR [#11](https://github.com/ArnabXD/kalimbook/pull/11) in [ArnabXD/kalimbook](https://github.com/ArnabXD/kalimbook)
-6. 🎉 Merged PR [#10](https://github.com/ArnabXD/kalimbook/pull/10) in [ArnabXD/kalimbook](https://github.com/ArnabXD/kalimbook)
-7. 💪 Opened PR [#10](https://github.com/ArnabXD/kalimbook/pull/10) in [ArnabXD/kalimbook](https://github.com/ArnabXD/kalimbook)
-8. 🎉 Merged PR [#9](https://github.com/ArnabXD/kalimbook/pull/9) in [ArnabXD/kalimbook](https://github.com/ArnabXD/kalimbook)
-9. 💪 Opened PR [#9](https://github.com/ArnabXD/kalimbook/pull/9) in [ArnabXD/kalimbook](https://github.com/ArnabXD/kalimbook)
-10. 🎉 Merged PR [#8](https://github.com/ArnabXD/kalimbook/pull/8) in [ArnabXD/kalimbook](https://github.com/ArnabXD/kalimbook)
+1. 🎉 Merged PR [#13](https://github.com/ArnabXD/kalimbook/pull/13) in [ArnabXD/kalimbook](https://github.com/ArnabXD/kalimbook)
+2. 💪 Opened PR [#13](https://github.com/ArnabXD/kalimbook/pull/13) in [ArnabXD/kalimbook](https://github.com/ArnabXD/kalimbook)
+3. 🎉 Merged PR [#12](https://github.com/ArnabXD/kalimbook/pull/12) in [ArnabXD/kalimbook](https://github.com/ArnabXD/kalimbook)
+4. 🗣 Commented on [#12](https://github.com/ArnabXD/kalimbook/pull/12#issuecomment-8190759651) in [ArnabXD/kalimbook](https://github.com/ArnabXD/kalimbook)
+5. 💪 Opened PR [#12](https://github.com/ArnabXD/kalimbook/pull/12) in [ArnabXD/kalimbook](https://github.com/ArnabXD/kalimbook)
+6. 🎉 Merged PR [#11](https://github.com/ArnabXD/kalimbook/pull/11) in [ArnabXD/kalimbook](https://github.com/ArnabXD/kalimbook)
+7. 💪 Opened PR [#11](https://github.com/ArnabXD/kalimbook/pull/11) in [ArnabXD/kalimbook](https://github.com/ArnabXD/kalimbook)
+8. 🎉 Merged PR [#10](https://github.com/ArnabXD/kalimbook/pull/10) in [ArnabXD/kalimbook](https://github.com/ArnabXD/kalimbook)
+9. 💪 Opened PR [#10](https://github.com/ArnabXD/kalimbook/pull/10) in [ArnabXD/kalimbook](https://github.com/ArnabXD/kalimbook)
+10. 🎉 Merged PR [#9](https://github.com/ArnabXD/kalimbook/pull/9) in [ArnabXD/kalimbook](https://github.com/ArnabXD/kalimbook)
 <!--END_SECTION:activity-->
 
 ### 👋 Say hi
