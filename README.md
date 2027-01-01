@@ -21,16 +21,16 @@ Before that there were Telegram bots, lots of them. Some are still around, like 
 ### ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#16](https://github.com/ArnabXD/kalimbook/pull/16) in [ArnabXD/kalimbook](https://github.com/ArnabXD/kalimbook)
-2. 🚀 Published release [v0.1.32](https://github.com/ArnabXD/whatspurr/releases/tag/v0.1.32) in [ArnabXD/whatspurr](https://github.com/ArnabXD/whatspurr)
-3. 💪 Opened PR [#16](https://github.com/ArnabXD/kalimbook/pull/16) in [ArnabXD/kalimbook](https://github.com/ArnabXD/kalimbook)
-4. 🎉 Merged PR [#15](https://github.com/ArnabXD/kalimbook/pull/15) in [ArnabXD/kalimbook](https://github.com/ArnabXD/kalimbook)
-5. 💪 Opened PR [#15](https://github.com/ArnabXD/kalimbook/pull/15) in [ArnabXD/kalimbook](https://github.com/ArnabXD/kalimbook)
-6. 🎉 Merged PR [#14](https://github.com/ArnabXD/kalimbook/pull/14) in [ArnabXD/kalimbook](https://github.com/ArnabXD/kalimbook)
-7. 💪 Opened PR [#14](https://github.com/ArnabXD/kalimbook/pull/14) in [ArnabXD/kalimbook](https://github.com/ArnabXD/kalimbook)
-8. 🎉 Merged PR [#13](https://github.com/ArnabXD/kalimbook/pull/13) in [ArnabXD/kalimbook](https://github.com/ArnabXD/kalimbook)
-9. 💪 Opened PR [#13](https://github.com/ArnabXD/kalimbook/pull/13) in [ArnabXD/kalimbook](https://github.com/ArnabXD/kalimbook)
-10. 🎉 Merged PR [#12](https://github.com/ArnabXD/kalimbook/pull/12) in [ArnabXD/kalimbook](https://github.com/ArnabXD/kalimbook)
+1. ℹ️ Labeled issue [#44](https://github.com/ArnabXD/whatspurr/issues/44) in [ArnabXD/whatspurr](https://github.com/ArnabXD/whatspurr)
+2. ℹ️ Labeled issue [#44](https://github.com/ArnabXD/whatspurr/issues/44) in [ArnabXD/whatspurr](https://github.com/ArnabXD/whatspurr)
+3. ❗ Opened issue [#44](https://github.com/ArnabXD/whatspurr/issues/44) in [ArnabXD/whatspurr](https://github.com/ArnabXD/whatspurr)
+4. ℹ️ Labeled issue [#43](https://github.com/ArnabXD/whatspurr/issues/43) in [ArnabXD/whatspurr](https://github.com/ArnabXD/whatspurr)
+5. ℹ️ Labeled issue [#43](https://github.com/ArnabXD/whatspurr/issues/43) in [ArnabXD/whatspurr](https://github.com/ArnabXD/whatspurr)
+6. ❗ Opened issue [#43](https://github.com/ArnabXD/whatspurr/issues/43) in [ArnabXD/whatspurr](https://github.com/ArnabXD/whatspurr)
+7. ℹ️ Labeled issue [#42](https://github.com/ArnabXD/whatspurr/issues/42) in [ArnabXD/whatspurr](https://github.com/ArnabXD/whatspurr)
+8. ℹ️ Labeled issue [#42](https://github.com/ArnabXD/whatspurr/issues/42) in [ArnabXD/whatspurr](https://github.com/ArnabXD/whatspurr)
+9. ❗ Opened issue [#42](https://github.com/ArnabXD/whatspurr/issues/42) in [ArnabXD/whatspurr](https://github.com/ArnabXD/whatspurr)
+10. ℹ️ Labeled issue [#41](https://github.com/ArnabXD/whatspurr/issues/41) in [ArnabXD/whatspurr](https://github.com/ArnabXD/whatspurr)
 <!--END_SECTION:activity-->
 
 ### 👋 Say hi
